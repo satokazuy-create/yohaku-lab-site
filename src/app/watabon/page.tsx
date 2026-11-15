@@ -139,7 +139,7 @@ export default function WatabonPage() {
         <p className="text-xs text-ink-faint">
           主催:わたしの街の心理師さん　はじめ
           <br />
-          公認心理師／臨床発達心理士／社会福祉士／精神保健福祉士
+          公認心理師／臨床発達心理士／社会福祉士／精神保健福祉士／キャリアコンサルタント
         </p>
         <PrimaryButton href="/contact" className="mt-2">
           わたぼんについて相談する

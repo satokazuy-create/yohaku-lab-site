@@ -106,8 +106,8 @@ export default function Home() {
           <br />
           人生に彩りを。
         </h1>
-        <p className="yh-rise relative max-w-[600px] text-[14.5px] leading-[1.95] text-ink-soft [animation-delay:0.4s]">
-          公認心理師・社会福祉士・精神保健福祉士・キャリアコンサルタントとして、
+        <p className="yh-rise relative max-w-[700px] text-[14.5px] leading-[1.95] text-ink-soft [animation-delay:0.4s]">
+          公認心理師・臨床発達心理士・社会福祉士・精神保健福祉士・キャリアコンサルタントとして、
           <br />
           個人相談・企業支援・地域づくりを通して、
           <br />
@@ -245,6 +245,24 @@ export default function Home() {
                 </p>
               </a>
             ))}
+          </div>
+
+          {/* 約1分でYOHAKU Labの全体像が分かるPR動画。音が出るため自動再生はしない */}
+          <div className="mx-auto mt-20 flex max-w-[820px] flex-col items-center gap-3.5 text-center">
+            <div className="text-xs tracking-[0.24em] text-ink-faint">MOVIE</div>
+            <h3 className="font-serif text-[clamp(20px,2.6vw,26px)] font-medium">
+              1分でわかる YOHAKU Lab
+            </h3>
+            <p className="text-[13px] text-ink-faint">約70秒・音が出ます</p>
+            <video
+              src="/videos/yohaku-pr-1min.mp4"
+              poster="/videos/yohaku-pr-1min-poster.jpg"
+              preload="none"
+              controls
+              playsInline
+              aria-label="1分でわかる YOHAKU Lab(PR動画)"
+              className="mt-4 block aspect-video w-full rounded-card border border-border bg-bg-alt shadow-[0_18px_40px_oklch(27%_0.015_85/0.1)]"
+            />
           </div>
         </Container>
       </Reveal>

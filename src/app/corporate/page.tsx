@@ -133,7 +133,7 @@ export default function CorporatePage() {
             <div className="flex flex-col gap-2 bg-surface p-6">
               <div className="text-[11px] text-ink-faint">担当</div>
               <div className="text-[13.5px] leading-[1.7] text-ink-soft">
-                公認心理師／社会福祉士／精神保健福祉士／臨床発達心理士／キャリアコンサルタント
+                公認心理師／臨床発達心理士／社会福祉士／精神保健福祉士／キャリアコンサルタント
               </div>
             </div>
             <div className="flex flex-col gap-2 bg-surface p-6">
@@ -269,6 +269,7 @@ export default function CorporatePage() {
 
       <SimpleFooter>
         <SecondaryButton href="/#audiences">できること 一覧に戻る</SecondaryButton>
+        <p className="mt-3 text-xs text-ink-faint">掲載日：令和8年11月9日</p>
       </SimpleFooter>
     </>
   );

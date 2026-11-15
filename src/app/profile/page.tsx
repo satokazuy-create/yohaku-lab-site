@@ -11,12 +11,25 @@ export const metadata: Metadata = {
   description: "なぜ、YOHAKU Labを始めたのか。マニフェストと経歴・資格。",
 };
 
-const CREDENTIALS = [
+const OPERATOR_INFO = [
+  { label: "名称", value: "YOHAKU Lab（屋号：わたしの街の心理師さん）" },
+  { label: "代表", value: "はじめ" },
+  { label: "所在地", value: "東京" },
+  { label: "対応地域", value: "東京都内（対面）／全国（オンライン）" },
+];
+
+const QUALIFICATIONS = [
   "公認心理師",
-  "臨床心理士",
+  "臨床発達心理士",
+  "社会福祉士",
   "精神保健福祉士",
+  "キャリアコンサルタント",
+];
+
+const CAREER = [
   "福祉・医療・産業分野での相談支援歴 20年以上",
-  "企業・行政・地域包括支援センター等での研修・講演実績多数",
+  "企業・行政・居宅・施設・地域包括支援センター等での研修・講演",
+  "介護・福祉事業所に向けた、カスタマーハラスメント対策の外部相談窓口・研修",
 ];
 
 export default function ProfilePage() {
@@ -32,6 +45,19 @@ export default function ProfilePage() {
           なぜ、YOHAKU Labを始めたのか
         </h1>
       </section>
+
+      {/* ============ 運営者情報 ============ */}
+      <Reveal className="mx-auto max-w-[680px] px-5 pt-8 tab:px-10">
+        <div className="mb-3 text-[11px] tracking-[0.1em] text-ink-faint">運営者情報</div>
+        <dl className="m-0 flex flex-col border-t border-border">
+          {OPERATOR_INFO.map((item) => (
+            <div key={item.label} className="flex gap-4 border-b border-border py-3 text-[13.5px] leading-[1.8]">
+              <dt className="w-20 shrink-0 text-ink-faint">{item.label}</dt>
+              <dd className="m-0 text-ink-soft">{item.value}</dd>
+            </div>
+          ))}
+        </dl>
+      </Reveal>
 
       {/* ============ マニフェスト ============ */}
       <section className="mx-auto max-w-[680px] px-5 pb-8 pt-10 tab:px-10">
@@ -153,13 +179,20 @@ export default function ProfilePage() {
 
       {/* ============ 資格・経歴 ============ */}
       <Reveal className="bg-bg-alt px-5 py-14 tab:px-10">
-        <Container maxWidth="680px" className="!px-0 flex flex-col gap-4">
-          <div className="text-[11px] tracking-[0.1em] text-ink-faint">資格・経歴</div>
-          <ul className="flex list-none flex-col gap-2 p-0 text-[12.5px] leading-[1.7] text-ink-faint">
-            {CREDENTIALS.map((c) => (
-              <li key={c}>{c}</li>
-            ))}
-          </ul>
+        <Container maxWidth="680px" className="!px-0 flex flex-col gap-8">
+          {[
+            { heading: "資格", items: QUALIFICATIONS },
+            { heading: "経歴", items: CAREER },
+          ].map((group) => (
+            <div key={group.heading} className="flex flex-col gap-3">
+              <div className="text-[11px] tracking-[0.1em] text-ink-faint">{group.heading}</div>
+              <ul className="flex list-none flex-col gap-2 p-0 text-[13px] leading-[1.7] text-ink-soft">
+                {group.items.map((item) => (
+                  <li key={item}>{item}</li>
+                ))}
+              </ul>
+            </div>
+          ))}
         </Container>
       </Reveal>
 

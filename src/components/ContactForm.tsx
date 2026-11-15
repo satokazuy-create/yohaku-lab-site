@@ -4,7 +4,7 @@ import { useState } from "react";
 import { PrimaryButtonAction } from "@/components/Buttons";
 
 const CONTACT_EMAIL = "yohaku.rab@gmail.com";
-const CATEGORIES = ["個人相談", "法人相談", "講演依頼", "メディア・コラボ", "その他"];
+const CATEGORIES = ["個人相談", "法人相談", "講演依頼", "メディア・コラボ", "カスタマーハラスメント対策のご相談", "その他"];
 
 const fieldClass =
   "rounded-[10px] border border-border bg-bg px-4 py-3 text-[13px] text-ink outline-none transition-colors duration-300 placeholder:text-ink-faint";

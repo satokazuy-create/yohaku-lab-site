@@ -20,6 +20,16 @@ const LECTURE_RESULTS = [
   "対人援助職を対象としたメンタルヘルス・相談援助研修等",
 ];
 
+const CUSTOMER_HARASSMENT_RESULTS = [
+  "令和8年10月　（訪問系事業所など）職員向け　カスタマーハラスメント研修",
+  "介護事業所のカスタマーハラスメント外部相談窓口（EAP）の運営",
+];
+
+const RESULT_GROUPS = [
+  { heading: "講師・講演実績", items: LECTURE_RESULTS },
+  { heading: "カスタマーハラスメント対策", items: CUSTOMER_HARASSMENT_RESULTS },
+];
+
 export default function ResultsPage() {
   return (
     <>
@@ -37,17 +47,23 @@ export default function ResultsPage() {
       </section>
 
       <Reveal className="mx-auto max-w-[760px] px-5 pb-24 pt-6 tab:px-10" threshold={0.15}>
-        <div className="mb-6 text-xs tracking-[0.24em] text-ink-faint">講師・講演実績</div>
-        <ul className="flex flex-col gap-0 border-t border-border">
-          {LECTURE_RESULTS.map((item) => (
-            <li
-              key={item}
-              className="border-b border-border py-4 text-[14px] leading-[1.8] text-ink-soft"
-            >
-              {item}
-            </li>
+        <div className="flex flex-col gap-14">
+          {RESULT_GROUPS.map((group) => (
+            <div key={group.heading}>
+              <div className="mb-6 text-xs tracking-[0.24em] text-ink-faint">{group.heading}</div>
+              <ul className="flex flex-col gap-0 border-t border-border">
+                {group.items.map((item) => (
+                  <li
+                    key={item}
+                    className="border-b border-border py-4 text-[14px] leading-[1.8] text-ink-soft"
+                  >
+                    {item}
+                  </li>
+                ))}
+              </ul>
+            </div>
           ))}
-        </ul>
+        </div>
       </Reveal>
 
       <SimpleFooter>
