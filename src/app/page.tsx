@@ -107,7 +107,7 @@ export default function Home() {
           人生に彩りを。
         </h1>
         <p className="yh-rise relative max-w-[700px] text-[14.5px] leading-[1.95] text-ink-soft [animation-delay:0.4s]">
-          公認心理師・臨床発達心理士・社会福祉士・精神保健福祉士・キャリアコンサルタントとして、
+          心理と福祉の専門職として、
           <br />
           個人相談・企業支援・地域づくりを通して、
           <br />
@@ -187,6 +187,11 @@ export default function Home() {
               </div>
               <p className="font-serif text-sm text-ink-faint">
                 対話とテクノロジーで、あなたがあなたに還る時間を。
+              </p>
+              <p className="text-xs leading-[1.9] tracking-[0.04em] text-ink-faint">
+                公認心理師／臨床発達心理士／社会福祉士／
+                <br className="mob:hidden" />
+                精神保健福祉士／キャリアコンサルタント
               </p>
               <TextLink href="/profile">プロフィールを読む →</TextLink>
             </div>
