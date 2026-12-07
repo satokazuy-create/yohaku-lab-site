@@ -39,7 +39,7 @@ export default function ProductPage() {
             />
           </div>
           <div className="flex flex-col items-start gap-3.5">
-            <span className="rounded-pill bg-accent-soft px-3.5 py-1.5 text-[11px] tracking-[0.06em] text-accent">
+            <span className="rounded-pill bg-accent-soft px-3.5 py-1.5 text-xs tracking-[0.06em] text-accent">
               セルフチェックツール
             </span>
             <h2 className="font-serif text-[22px] font-semibold">余白コンパス</h2>
@@ -62,7 +62,7 @@ export default function ProductPage() {
       <Reveal className="bg-bg-alt px-5 py-16 tab:px-10" threshold={0.15}>
         <div className="mx-auto grid max-w-[1000px] grid-cols-1 items-center gap-10 tab:grid-cols-[1.2fr_1fr]">
           <div className="flex flex-col items-start gap-3.5 tab:order-1">
-            <span className="rounded-pill bg-warm-soft px-3.5 py-1.5 text-[11px] tracking-[0.06em] text-warm-ink">
+            <span className="rounded-pill bg-warm-soft px-3.5 py-1.5 text-xs tracking-[0.06em] text-warm-ink">
               YOHAKU PLAY 01
             </span>
             <h2 className="font-serif text-[22px] font-semibold">余白ビンゴ</h2>

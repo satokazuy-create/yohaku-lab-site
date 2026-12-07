@@ -79,7 +79,7 @@ export function TextLink({
     <Link
       href={href}
       target={target}
-      className={`inline-block border-b border-ink pb-0.5 text-[13.5px] text-ink transition-colors duration-300 hover:border-accent hover:text-accent ${className}`}
+      className={`relative inline-block border-b border-ink pb-0.5 text-[13.5px] before:absolute before:-inset-x-1 before:-inset-y-3 before:content-[''] text-ink transition-colors duration-300 hover:border-accent hover:text-accent ${className}`}
     >
       {children}
     </Link>
@@ -98,7 +98,7 @@ export function PillLink({
   return (
     <a
       href={href}
-      className={`whitespace-nowrap rounded-pill border border-border px-4 py-2 text-[12.5px] text-ink-soft transition-colors duration-300 hover:border-accent hover:text-accent ${className}`}
+      className={`inline-flex min-h-11 items-center whitespace-nowrap rounded-pill border border-border px-4 py-2 text-[12.5px] text-ink-soft transition-colors duration-300 hover:border-accent hover:text-accent ${className}`}
     >
       {children}
     </a>

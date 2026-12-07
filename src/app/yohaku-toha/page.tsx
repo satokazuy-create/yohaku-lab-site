@@ -204,7 +204,7 @@ export default function YohakuTohaPage() {
                 </div>
                 <h3 className="font-serif text-[16.5px] font-semibold">{d.label}</h3>
                 <p className="text-[12.5px] leading-[1.8] text-ink-soft">{d.desc}</p>
-                <p className="border-t border-border pt-1.5 text-[11.5px] leading-[1.7] text-ink-faint">
+                <p className="border-t border-border pt-1.5 text-xs leading-[1.7] text-ink-faint">
                   {d.question}
                 </p>
               </div>

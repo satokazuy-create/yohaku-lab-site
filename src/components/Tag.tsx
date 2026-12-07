@@ -18,7 +18,7 @@ export default function Tag({
 }) {
   return (
     <span
-      className={`inline-flex items-center rounded-pill px-3.5 py-1.5 text-[11px] tracking-[0.06em] ${VARIANTS[variant]} ${className}`}
+      className={`inline-flex items-center rounded-pill px-3.5 py-1.5 text-xs tracking-[0.06em] ${VARIANTS[variant]} ${className}`}
     >
       {children}
     </span>

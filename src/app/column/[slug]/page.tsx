@@ -36,7 +36,7 @@ export default async function ColumnArticlePage({
     return (
       <>
         <section className="mx-auto flex max-w-[680px] flex-col items-center gap-4 px-5 pb-6 pt-22 text-center tab:px-10">
-          <span className="yh-rise rounded-pill bg-accent-soft px-3.5 py-1.5 text-[11px] tracking-[0.06em] text-accent [animation-delay:0.1s]">
+          <span className="yh-rise rounded-pill bg-accent-soft px-3.5 py-1.5 text-xs tracking-[0.06em] text-accent [animation-delay:0.1s]">
             {article.series}
           </span>
           <h1 className="yh-rise font-serif text-[clamp(24px,3.4vw,32px)] font-medium leading-[1.6] tracking-[0.02em] [animation-delay:0.25s]">
@@ -110,7 +110,7 @@ export default async function ColumnArticlePage({
               as="div"
               className="my-2 flex flex-col gap-2.5 rounded-card-sm bg-bg-alt px-7 py-6"
             >
-              <div className="text-[11px] tracking-[0.1em] text-ink-faint">今日の小さな問い</div>
+              <div className="text-xs tracking-[0.1em] text-ink-faint">今日の小さな問い</div>
               <p className="text-sm leading-[1.9] text-ink">
                 最近、誰かの言葉や態度に、強く反応したことはあったでしょうか。
                 <br />

@@ -53,7 +53,7 @@ function FooterColumn({
 }) {
   return (
     <div className="flex flex-col gap-3 text-[13px] text-ink-soft">
-      <div className="mb-1 text-[11px] tracking-[0.1em] text-ink-faint">
+      <div className="mb-1 text-xs tracking-[0.1em] text-ink-faint">
         {heading}
       </div>
       {links.map((link) => (
@@ -62,7 +62,7 @@ function FooterColumn({
           href={link.href}
           target={link.external ? "_blank" : undefined}
           rel={link.external ? "noopener noreferrer" : undefined}
-          className="transition-colors duration-300 hover:text-ink"
+          className="-my-2 self-start py-2 transition-colors duration-300 hover:text-ink"
         >
           {link.label}
         </a>

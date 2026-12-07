@@ -48,7 +48,7 @@ export default function ProfilePage() {
 
       {/* ============ 運営者情報 ============ */}
       <Reveal className="mx-auto max-w-[680px] px-5 pt-8 tab:px-10">
-        <div className="mb-3 text-[11px] tracking-[0.1em] text-ink-faint">運営者情報</div>
+        <div className="mb-3 text-xs tracking-[0.1em] text-ink-faint">運営者情報</div>
         <dl className="m-0 flex flex-col border-t border-border">
           {OPERATOR_INFO.map((item) => (
             <div key={item.label} className="flex gap-4 border-b border-border py-3 text-[13.5px] leading-[1.8]">
@@ -185,7 +185,7 @@ export default function ProfilePage() {
             { heading: "経歴", items: CAREER },
           ].map((group) => (
             <div key={group.heading} className="flex flex-col gap-3">
-              <div className="text-[11px] tracking-[0.1em] text-ink-faint">{group.heading}</div>
+              <div className="text-xs tracking-[0.1em] text-ink-faint">{group.heading}</div>
               <ul className="flex list-none flex-col gap-2 p-0 text-[13px] leading-[1.7] text-ink-soft">
                 {group.items.map((item) => (
                   <li key={item}>{item}</li>

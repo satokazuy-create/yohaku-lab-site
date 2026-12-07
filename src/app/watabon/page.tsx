@@ -37,7 +37,7 @@ export default function WatabonPage() {
       {/* ============ HERO ============ */}
       <section className="relative mx-auto flex max-w-[900px] flex-col items-center gap-5.5 overflow-hidden px-5 pb-14 pt-24 text-center tab:px-10">
         <DriftBlob color="var(--color-warm-soft)" size={300} top={-100} left={-60} />
-        <span className="relative rounded-pill bg-accent-soft px-3.5 py-1.5 text-[11px] tracking-[0.06em] text-accent">
+        <span className="relative rounded-pill bg-accent-soft px-3.5 py-1.5 text-xs tracking-[0.06em] text-accent">
           個人向けプロダクト
         </span>
         <h1 className="yh-rise relative font-serif text-[clamp(28px,4.4vw,42px)] font-medium leading-[1.75] tracking-[0.02em] [animation-delay:0.15s]">
@@ -68,7 +68,7 @@ export default function WatabonPage() {
           <p className="text-[14.5px] leading-[2.1] text-ink-soft">
             「わたぼん(わたしの絵本)」は、わたしのこれまでの人生を、やさしくふりかえりながら、わたしの絵本としてカタチにしていくプロジェクトです。
           </p>
-          <div className="mt-2 text-[11px] text-ink-faint">こんな方におすすめです</div>
+          <div className="mt-2 text-xs text-ink-faint">こんな方におすすめです</div>
           <div className="flex flex-wrap justify-center gap-2.5">
             {FIT_FOR.map((f) => (
               <span key={f} className="rounded-pill border border-border bg-surface px-4.5 py-2.25 text-[13px] text-ink-soft">

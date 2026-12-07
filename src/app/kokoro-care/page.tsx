@@ -66,20 +66,20 @@ export default function KokoroCarePage() {
           </p>
           <div className="grid grid-cols-1 gap-px overflow-hidden rounded-card-sm border border-border bg-border tab:grid-cols-3">
             <div className="flex flex-col gap-2 bg-surface p-6">
-              <div className="text-[11px] tracking-[0.06em] text-ink-faint">形式</div>
+              <div className="text-xs tracking-[0.06em] text-ink-faint">形式</div>
               <div className="text-[13.5px] leading-[1.7] text-ink-soft">ビデオ通話(Zoom等)／1回50分</div>
             </div>
             <div className="flex flex-col gap-2 bg-surface p-6">
-              <div className="text-[11px] tracking-[0.06em] text-ink-faint">流れ</div>
+              <div className="text-xs tracking-[0.06em] text-ink-faint">流れ</div>
               <div className="text-[13.5px] leading-[1.7] text-ink-soft">申込 → 日程調整 → 初回相談 → 継続 or 単発</div>
             </div>
             <div className="flex flex-col gap-2 bg-surface p-6">
-              <div className="text-[11px] tracking-[0.06em] text-ink-faint">対象</div>
+              <div className="text-xs tracking-[0.06em] text-ink-faint">対象</div>
               <div className="text-[13.5px] leading-[1.7] text-ink-soft">個人(成人)／全国どこからでも</div>
             </div>
           </div>
           <div className="mt-8 flex flex-col gap-2 rounded-card-sm border border-border bg-surface px-7 py-6">
-            <div className="text-[11px] text-ink-faint">声</div>
+            <div className="text-xs text-ink-faint">声</div>
             <p className="text-[13.5px] italic leading-[1.8] text-ink-soft">
               「対面だと身構えてしまうけれど、画面越しだから話せたことがありました。」
             </p>

@@ -34,7 +34,7 @@ export default function ColumnListPage() {
                 href={`/column/${a.slug}`}
                 className="flex flex-col gap-3.5 bg-surface p-8 transition-[transform,box-shadow] duration-400 ease-out hover:-translate-y-1.5 hover:shadow-[0_18px_40px_oklch(27%_0.015_85/0.09)]"
               >
-                <span className="inline-flex w-fit items-center rounded-pill bg-accent-soft px-3 py-1.5 text-[11px] tracking-[0.06em] text-accent">
+                <span className="inline-flex w-fit items-center rounded-pill bg-accent-soft px-3 py-1.5 text-xs tracking-[0.06em] text-accent">
                   {a.series}
                 </span>
                 <h2 className="font-serif text-lg font-semibold text-ink">{a.title}</h2>

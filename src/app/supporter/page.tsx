@@ -99,7 +99,7 @@ export default function SupporterPage() {
           <p className="mb-8 max-w-[640px] text-sm leading-[1.9] text-ink-soft">
             トラウマを知り、その反応や影響を理解して、「みんながトラウマ体験をしているかもしれない」という前提で、配慮ある関わりをするケアの姿勢です。困った行動の背景には、その人なりの体験や苦しさが隠れていることがあります。
           </p>
-          <div className="mb-3.5 text-[11px] tracking-[0.1em] text-ink-faint">
+          <div className="mb-3.5 text-xs tracking-[0.1em] text-ink-faint">
             4つのR — 理解する・気づく・対応する・再トラウマ化を防ぐ
           </div>
           <div className="mb-9 grid grid-cols-1 gap-px overflow-hidden rounded-card-sm border border-border bg-border tab:grid-cols-4">
@@ -110,7 +110,7 @@ export default function SupporterPage() {
               </div>
             ))}
           </div>
-          <div className="mb-3.5 text-[11px] tracking-[0.1em] text-ink-faint">6つの主要原則</div>
+          <div className="mb-3.5 text-xs tracking-[0.1em] text-ink-faint">6つの主要原則</div>
           <div className="grid grid-cols-1 gap-px overflow-hidden rounded-card-sm border border-border bg-border tab:grid-cols-3">
             {PRINCIPLES.map((p) => (
               <div
@@ -137,8 +137,9 @@ export default function SupporterPage() {
           </p>
           <div className="flex flex-wrap gap-2.5">
             {WARNING_SIGNS.map((w) => (
-              <span key={w} className="rounded-pill bg-warm-soft px-4 py-2 text-[12.5px] text-warm-ink">
-                🟡 {w}
+              <span key={w} className="inline-flex items-center gap-2 rounded-pill bg-warm-soft px-4 py-2 text-[12.5px] text-warm-ink">
+                <span aria-hidden className="h-2 w-2 shrink-0 rounded-full bg-warm" />
+                {w}
               </span>
             ))}
           </div>

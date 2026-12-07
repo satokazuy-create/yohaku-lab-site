@@ -120,7 +120,7 @@ export default function CorporatePage() {
             ))}
           </div>
 
-          <div className="mb-3 text-[11px] tracking-[0.1em] text-ink-faint">こんなときに、ご利用いただけます</div>
+          <div className="mb-3 text-xs tracking-[0.1em] text-ink-faint">こんなときに、ご利用いただけます</div>
           <div className="mb-9 flex flex-wrap gap-2.5">
             {EAP_SCENES.map((s) => (
               <span key={s} className="rounded-pill border border-border bg-surface px-4 py-2 text-[12.5px] text-ink-soft">
@@ -131,17 +131,17 @@ export default function CorporatePage() {
 
           <div className="grid grid-cols-1 gap-px overflow-hidden rounded-card-sm border border-border bg-border tab:grid-cols-3">
             <div className="flex flex-col gap-2 bg-surface p-6">
-              <div className="text-[11px] text-ink-faint">担当</div>
+              <div className="text-xs text-ink-faint">担当</div>
               <div className="text-[13.5px] leading-[1.7] text-ink-soft">
                 公認心理師／臨床発達心理士／社会福祉士／精神保健福祉士／キャリアコンサルタント
               </div>
             </div>
             <div className="flex flex-col gap-2 bg-surface p-6">
-              <div className="text-[11px] text-ink-faint">形式</div>
+              <div className="text-xs text-ink-faint">形式</div>
               <div className="text-[13.5px] leading-[1.7] text-ink-soft">オンラインと訪問を組み合わせた柔軟な支援スタイル</div>
             </div>
             <div className="flex flex-col gap-2 bg-surface p-6">
-              <div className="text-[11px] text-ink-faint">費用</div>
+              <div className="text-xs text-ink-faint">費用</div>
               <div className="text-[13.5px] leading-[1.7] text-ink-soft">
                 事業所規模・ご希望内容に応じて個別にご提案(ご相談・お見積りは無料)
               </div>
@@ -204,7 +204,7 @@ export default function CorporatePage() {
             健康経営優良法人認定に向けた体制づくりや、社内制度の設計・見直しを心理・福祉の専門知見からサポートします。
           </p>
           <div className="flex flex-col gap-2 rounded-card-sm bg-bg-alt px-7 py-6">
-            <div className="text-[11px] text-ink-faint">声</div>
+            <div className="text-xs text-ink-faint">声</div>
             <p className="text-[13.5px] italic leading-[1.8] text-ink-soft">
               「制度は作ったものの、現場で機能していなかった。外部の視点が入ることで、初めて実態が見えてきました。」
             </p>
@@ -226,7 +226,7 @@ export default function CorporatePage() {
             </p>
           </div>
 
-          <div className="mb-3 text-[11px] tracking-[0.1em] text-ink-faint">できること</div>
+          <div className="mb-3 text-xs tracking-[0.1em] text-ink-faint">できること</div>
           <ul className="mb-9 flex list-none flex-col border-t border-border p-0">
             {HARASSMENT_SUPPORT.map((item) => (
               <li key={item} className="border-b border-border py-4 text-[13.5px] leading-[1.8] text-ink-soft">
@@ -236,7 +236,7 @@ export default function CorporatePage() {
           </ul>
 
           <div className="flex flex-col gap-2 rounded-card-sm border border-border bg-surface p-6">
-            <div className="text-[11px] text-ink-faint">対応地域</div>
+            <div className="text-xs text-ink-faint">対応地域</div>
             <div className="text-[13.5px] leading-[1.7] text-ink-soft">東京都内（対面）／全国（オンライン）</div>
           </div>
           <p className="mt-4 text-xs leading-[1.8] text-ink-faint">

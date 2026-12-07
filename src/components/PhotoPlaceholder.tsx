@@ -11,7 +11,7 @@ export default function PhotoPlaceholder({
 }) {
   return (
     <div
-      className={`flex items-center justify-center border border-border bg-bg-alt px-4 text-center text-[11px] leading-relaxed text-ink-faint ${className}`}
+      className={`flex items-center justify-center border border-border bg-bg-alt px-4 text-center text-xs leading-relaxed text-ink-faint ${className}`}
       style={{ height, borderRadius: radius }}
     >
       {label}

@@ -1,6 +1,7 @@
 "use client";
 
 import { useEffect, useRef, useState } from "react";
+import { useDialogFocus } from "./useDialogFocus";
 
 // 50秒のブランドフィルム(PULSE → 余白美術館)。縦長の画面では縦版、横長の画面では横版を出し分け、
 // クリック(ユーザー操作)を起点に音ありで最初から再生する。
@@ -15,19 +16,14 @@ export default function BrandMovieButton() {
   const [open, setOpen] = useState<Orientation | null>(null);
   const videoRef = useRef<HTMLVideoElement>(null);
 
+  const dialogRef = useRef<HTMLDivElement>(null);
+  const close = () => setOpen(null);
+  useDialogFocus(open !== null, dialogRef, close);
+
   useEffect(() => {
     if (!open) return;
-    function onKeyDown(e: KeyboardEvent) {
-      if (e.key === "Escape") setOpen(null);
-    }
-    document.addEventListener("keydown", onKeyDown);
-    document.body.style.overflow = "hidden";
     // 音ありで再生。ブラウザに止められた場合はコントロールから再生してもらう
     videoRef.current?.play().catch(() => {});
-    return () => {
-      document.removeEventListener("keydown", onKeyDown);
-      document.body.style.overflow = "";
-    };
   }, [open]);
 
   function openFilm() {
@@ -41,7 +37,7 @@ export default function BrandMovieButton() {
       <button
         type="button"
         onClick={openFilm}
-        className="yh-rise relative mt-3 inline-flex items-center gap-2.5 text-[13px] text-ink-soft transition-colors duration-300 hover:text-accent [animation-delay:0.9s]"
+        className="group yh-rise relative mt-3 inline-flex min-h-11 items-center gap-2.5 text-[13px] text-ink-soft transition-colors duration-300 hover:text-accent [animation-delay:0.9s]"
       >
         <span className="flex h-8 w-8 shrink-0 items-center justify-center rounded-full border border-border transition-colors duration-300 group-hover:border-accent">
           <svg width="10" height="12" viewBox="0 0 10 12" fill="none" aria-hidden>
@@ -53,10 +49,11 @@ export default function BrandMovieButton() {
 
       {film && (
         <div
+          ref={dialogRef}
           role="dialog"
           aria-modal="true"
           aria-label="ブランドムービー"
-          onClick={() => setOpen(null)}
+          onClick={close}
           className="fixed inset-0 z-100 flex items-center justify-center bg-ink/80 p-5 backdrop-blur-sm"
         >
           <div
@@ -70,9 +67,9 @@ export default function BrandMovieButton() {
           >
             <button
               type="button"
-              onClick={() => setOpen(null)}
+              onClick={close}
               aria-label="閉じる"
-              className="absolute right-3 top-3 z-10 flex h-9 w-9 items-center justify-center rounded-full bg-ink/60 text-surface transition-colors duration-300 hover:bg-ink"
+              className="absolute right-2 top-2 z-10 flex h-11 w-11 items-center justify-center rounded-full bg-ink/60 text-surface transition-colors duration-300 hover:bg-ink"
             >
               <svg width="14" height="14" viewBox="0 0 14 14" fill="none" aria-hidden>
                 <path

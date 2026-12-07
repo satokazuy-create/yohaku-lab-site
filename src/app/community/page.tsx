@@ -104,12 +104,12 @@ export default function CommunityPage() {
               className="flex flex-col gap-3.5 bg-surface p-7 transition-[transform,box-shadow] duration-400 ease-out hover:-translate-y-1.5 hover:shadow-[0_18px_40px_oklch(27%_0.015_85/0.09)]"
             >
               <PhotoPlaceholder label={p.photo} height={150} radius={14} />
-              <div className="text-[11px] text-ink-faint">
+              <div className="text-xs text-ink-faint">
                 {p.no} — {p.tagline}
               </div>
               <h3 className="font-serif text-lg font-semibold">{p.title}</h3>
               <p className="text-[12.5px] leading-[1.8] text-ink-soft">{p.desc}</p>
-              <div className="flex flex-wrap gap-x-4 gap-y-2 border-t border-border pt-2.5 text-[11.5px] text-ink-faint">
+              <div className="flex flex-wrap gap-x-4 gap-y-2 border-t border-border pt-2.5 text-xs text-ink-faint">
                 <span>{p.freq}</span>
                 <span>{p.price}</span>
               </div>
@@ -118,7 +118,7 @@ export default function CommunityPage() {
         </div>
 
         <div className="mb-9 flex flex-col gap-2 rounded-card-sm bg-bg-alt px-7 py-6">
-          <div className="text-[11px] tracking-[0.06em] text-ink-faint">私たちが大切にしていること</div>
+          <div className="text-xs tracking-[0.06em] text-ink-faint">私たちが大切にしていること</div>
           <div className="flex flex-wrap gap-2.5">
             {VALUES.map((v) => (
               <span key={v} className="rounded-pill border border-border bg-surface px-4 py-2 text-[12.5px] text-ink-soft">
@@ -162,7 +162,7 @@ export default function CommunityPage() {
           </div>
 
           <div className="mt-10">
-            <div className="mb-4 text-[11px] tracking-[0.1em] text-ink-faint">教室で使用するツール</div>
+            <div className="mb-4 text-xs tracking-[0.1em] text-ink-faint">教室で使用するツール</div>
             <div className="grid grid-cols-1 gap-px overflow-hidden rounded-card-sm border border-border bg-border tab:grid-cols-3">
               {TOOLS.map((t) => (
                 <a
@@ -172,11 +172,11 @@ export default function CommunityPage() {
                   rel="noopener noreferrer"
                   className="flex flex-col gap-2.5 bg-surface p-5.5 transition-[transform,box-shadow] duration-300 ease-out hover:-translate-y-0.75 hover:shadow-[0_12px_28px_oklch(27%_0.015_85/0.07)]"
                 >
-                  <div className="flex h-8 w-8 items-center justify-center rounded-lg bg-accent-soft text-[11px] font-semibold text-accent">
+                  <div className="flex h-8 w-8 items-center justify-center rounded-lg bg-accent-soft text-xs font-semibold text-accent">
                     {t.no}
                   </div>
                   <div className="text-[13px] font-semibold">{t.title}</div>
-                  <div className="text-[11.5px] text-ink-faint">PDFを見る →</div>
+                  <div className="text-xs text-ink-faint">PDFを見る →</div>
                 </a>
               ))}
             </div>
@@ -195,7 +195,7 @@ export default function CommunityPage() {
                 key={e.title}
                 className="flex flex-col gap-2.5 bg-surface p-6.5 transition-[transform,box-shadow] duration-400 ease-out hover:-translate-y-1 hover:shadow-[0_14px_32px_oklch(27%_0.015_85/0.08)]"
               >
-                <div className="text-[11px] text-ink-faint">{e.date}</div>
+                <div className="text-xs text-ink-faint">{e.date}</div>
                 <div className="font-serif text-base font-semibold">{e.title}</div>
                 <div className="text-[12.5px] leading-[1.7] text-ink-soft">{e.desc}</div>
               </div>

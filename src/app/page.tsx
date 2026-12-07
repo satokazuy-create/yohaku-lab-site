@@ -306,11 +306,11 @@ export default function Home() {
             </div>
           </div>
           <div className="flex flex-wrap items-center gap-6 rounded-card border border-border bg-surface px-8 py-7 transition-[transform,box-shadow] duration-400 ease-out hover:-translate-y-1 hover:shadow-[0_18px_40px_oklch(27%_0.015_85/0.08)]">
-            <div className="flex h-16 w-16 shrink-0 items-center justify-center rounded-2xl bg-warm-soft font-serif text-[22px] text-warm">
+            <div className="flex h-16 w-16 shrink-0 items-center justify-center rounded-2xl bg-warm-soft font-serif text-[22px] text-warm-ink" aria-hidden>
               絵
             </div>
             <div className="flex min-w-[220px] flex-1 flex-col gap-1.5">
-              <span className="text-[11px] tracking-[0.06em] text-ink-faint">
+              <span className="text-xs tracking-[0.06em] text-ink-faint">
                 FEATURED — エッセイ漫画
               </span>
               <div className="font-serif text-lg font-semibold">
