@@ -1,5 +1,6 @@
 "use client";
 
+import Image from "next/image";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useRef, useState } from "react";
@@ -41,9 +42,16 @@ export default function Header() {
         <Container className="flex items-center justify-between gap-6 py-5">
           <Link
             href="/"
-            className="-my-2 py-2 font-serif text-xl font-semibold tracking-[0.06em]"
+            className="-my-2 shrink-0 py-2"
           >
-            YOHAKU Lab
+            <Image
+              src="/images/logo-lockup.png"
+              alt="YOHAKU Lab"
+              width={619}
+              height={96}
+              priority
+              className="h-7 w-auto"
+            />
           </Link>
           <nav className="hidden gap-6 whitespace-nowrap text-[13.5px] tracking-[0.02em] text-ink-soft nav:flex">
             {NAV_ITEMS.map((item) => (
@@ -90,7 +98,13 @@ export default function Header() {
           className="yh-fade-in fixed inset-0 z-[60] flex flex-col overflow-y-auto bg-bg nav:hidden"
         >
           <Container className="flex w-full items-center justify-between gap-6 py-5">
-            <span className="font-serif text-xl font-semibold tracking-[0.06em]">YOHAKU Lab</span>
+            <Image
+              src="/images/logo-lockup.png"
+              alt="YOHAKU Lab"
+              width={619}
+              height={96}
+              className="h-7 w-auto"
+            />
             <button
               type="button"
               onClick={closeMenu}

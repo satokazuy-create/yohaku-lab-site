@@ -18,9 +18,16 @@ const notoSansJP = Noto_Sans_JP({
 });
 
 export const metadata: Metadata = {
+  metadataBase: new URL("https://yohaku-lab-site.vercel.app"),
   title: "YOHAKU Lab — 回復をデザインする研究所",
   description:
     "こころに羽を。からだに余白を。人生に彩りを。心理学・コミュニティデザイン・身体感覚・AIを組み合わせ、「回復」をデザインする研究所です。",
+  openGraph: {
+    siteName: "YOHAKU Lab",
+    locale: "ja_JP",
+    type: "website",
+  },
+  twitter: { card: "summary_large_image" },
 };
 
 export default function RootLayout({

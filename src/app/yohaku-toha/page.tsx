@@ -47,6 +47,22 @@ export default function YohakuTohaPage() {
         </h1>
       </section>
 
+      {/* ============ ロゴの物語(動画) ============ */}
+      <Reveal className="mx-auto flex max-w-[760px] flex-col items-center gap-3 px-5 pt-8 text-center tab:px-10" threshold={0.15}>
+        <div className="text-xs tracking-[0.24em] text-ink-faint">LOGO STORY</div>
+        <h2 className="font-serif text-[clamp(19px,2.4vw,23px)] font-medium">ロゴにこめた想い</h2>
+        <p className="text-[13px] text-ink-faint">36秒・音が出ます</p>
+        <video
+          src="/videos/yohaku-logo-story.mp4"
+          poster="/videos/yohaku-logo-story-poster.jpg"
+          preload="none"
+          controls
+          playsInline
+          aria-label="ロゴにこめた想い(YOHAKU Lab ロゴの物語・36秒)"
+          className="mt-3 block aspect-video w-full rounded-card border border-border bg-bg-alt"
+        />
+      </Reveal>
+
       {/* ============ BODY COPY ============ */}
       <Reveal
         className="mx-auto max-w-[680px] px-5 pb-20 pt-10 tab:px-10"
