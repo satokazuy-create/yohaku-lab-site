@@ -21,7 +21,7 @@ export default function ContactPage() {
           お問い合わせ
         </h1>
         <p className="yh-rise relative max-w-[540px] text-[14.5px] leading-[1.9] text-ink-soft [animation-delay:0.4s]">
-          個人相談・法人相談・講演依頼・メディア/コラボのご相談を承っています。下記フォームにご入力のうえ送信すると、お使いのメールソフトが起動します。
+          個人相談・法人相談・講演依頼・メディア/コラボのご相談を承っています。下記フォームにご入力のうえ送信してください。内容を確認のうえ、担当より折り返しご連絡いたします。
         </p>
       </section>
 
