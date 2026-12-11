@@ -19,15 +19,15 @@ const OPERATOR_INFO = [
 ];
 
 const QUALIFICATIONS = [
-  "公認心理師",
-  "臨床発達心理士",
-  "社会福祉士",
-  "精神保健福祉士",
-  "キャリアコンサルタント",
+  {
+    kind: "国家資格",
+    names: ["公認心理師", "社会福祉士", "精神保健福祉士", "キャリアコンサルタント"],
+  },
+  { kind: "民間資格", names: ["臨床発達心理士"] },
 ];
 
 const CAREER = [
-  "福祉・医療・産業分野での相談支援歴 20年以上",
+  "福祉・医療・産業分野・教育・高齢分野での相談・カウンセリング歴 20年以上",
   "企業・行政・居宅・施設・地域包括支援センター等での研修・講演",
   "介護・福祉事業所に向けた、カスタマーハラスメント対策の外部相談窓口・研修",
 ];
@@ -180,19 +180,29 @@ export default function ProfilePage() {
       {/* ============ 資格・経歴 ============ */}
       <Reveal className="bg-bg-alt px-5 py-14 tab:px-10">
         <Container maxWidth="680px" className="!px-0 flex flex-col gap-8">
-          {[
-            { heading: "資格", items: QUALIFICATIONS },
-            { heading: "経歴", items: CAREER },
-          ].map((group) => (
-            <div key={group.heading} className="flex flex-col gap-3">
-              <div className="text-xs tracking-[0.1em] text-ink-faint">{group.heading}</div>
-              <ul className="flex list-none flex-col gap-2 p-0 text-[13px] leading-[1.7] text-ink-soft">
-                {group.items.map((item) => (
-                  <li key={item}>{item}</li>
-                ))}
-              </ul>
-            </div>
-          ))}
+          <div className="flex flex-col gap-3">
+            <div className="text-xs tracking-[0.1em] text-ink-faint">資格</div>
+            <dl className="m-0 flex flex-col gap-4 text-[13px] leading-[1.7] text-ink-soft">
+              {QUALIFICATIONS.map((group) => (
+                <div key={group.kind} className="flex gap-4">
+                  <dt className="w-20 shrink-0 text-ink-faint">{group.kind}</dt>
+                  <dd className="m-0 flex flex-col gap-2">
+                    {group.names.map((name) => (
+                      <span key={name}>{name}</span>
+                    ))}
+                  </dd>
+                </div>
+              ))}
+            </dl>
+          </div>
+          <div className="flex flex-col gap-3">
+            <div className="text-xs tracking-[0.1em] text-ink-faint">経歴</div>
+            <ul className="flex list-none flex-col gap-2 p-0 text-[13px] leading-[1.7] text-ink-soft">
+              {CAREER.map((item) => (
+                <li key={item}>{item}</li>
+              ))}
+            </ul>
+          </div>
         </Container>
       </Reveal>
 
