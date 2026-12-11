@@ -107,18 +107,22 @@ export default function Home() {
           人生に彩りを。
         </h1>
         <p className="yh-rise relative max-w-[700px] text-[14.5px] leading-[1.95] text-ink-soft [animation-delay:0.4s]">
-          心理と福祉の専門職として、
+          心理と福祉、キャリア、
+          <br className="mob:hidden" />
+          コミュニティーデザインの専門職として、
           <br />
-          個人相談・企業支援・地域づくりを通して、
+          個人支援・企業支援・地域づくりを通して、
           <br />
-          一人ひとりが本来持つ「回復する力」と再びつながるお手伝いをしています。
+          それぞれが持つ「余白」「回復する力」と
+          <br className="mob:hidden" />
+          再びつながるお手伝いをしています。
         </p>
         <p className="yh-rise relative max-w-[560px] text-base leading-[1.9] text-ink-soft [animation-delay:0.55s]">
-          メンタルヘルスを、ポップに軽やかに。
+          心理学×福祉×キャリア×
+          <br className="mob:hidden" />
+          コミュニティー×AIを組み合わせ、
           <br />
-          心理学・コミュニティデザイン・身体感覚・AIを組み合わせ、
-          <br />
-          「回復」をデザインする研究所です。
+          「余白」をデザインする研究所です。
         </p>
         <div className="yh-rise relative mt-2 flex flex-wrap justify-center gap-4 [animation-delay:0.7s]">
           <PrimaryButton href="/yohaku-toha">余白について</PrimaryButton>
