@@ -28,7 +28,7 @@ export default function TopFooter() {
                 YOHAKU Lab
               </div>
               <p className="max-w-[260px] text-[13px] leading-[1.9] text-ink-faint">
-                回復をデザインする研究所。心理学・コミュニティデザイン・身体感覚・AIを組み合わせ、余白を社会のインフラにしていきます。
+                余白をデザインする研究所。心理学×福祉×キャリア×コミュニティー×AIを組み合わせ、余白を社会のインフラにしていきます。
               </p>
             </div>
             <FooterColumn heading="MENU" links={MENU_LINKS} />

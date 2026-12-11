@@ -118,6 +118,8 @@ export default function Home() {
           再びつながるお手伝いをしています。
         </p>
         <p className="yh-rise relative max-w-[560px] text-base leading-[1.9] text-ink-soft [animation-delay:0.55s]">
+          メンタルヘルスを、ポップに軽やかに。
+          <br />
           心理学×福祉×キャリア×
           <br className="mob:hidden" />
           コミュニティー×AIを組み合わせ、
