@@ -133,12 +133,12 @@ export default function Home() {
         <BrandMovieButton />
         <div className="yh-rise relative mt-8 [animation-delay:1s]">
           <Image
-            src="/images/hero-mountain-trail.png"
-            alt="山の稜線に続く木道を歩く人の水彩イラスト"
-            width={600}
-            height={600}
+            src="/images/hero-ridge-bench.webp"
+            alt="山の稜線に置かれた木のベンチと、霧のかかる山なみの水彩イラスト"
+            width={1000}
+            height={1000}
             priority
-            className="h-[280px] w-[280px] rounded-full object-cover shadow-[0_24px_60px_oklch(27%_0.015_85/0.12)] tab:h-[380px] tab:w-[380px]"
+            className="h-[320px] w-[320px] object-cover tab:h-[440px] tab:w-[440px]"
           />
         </div>
         <svg

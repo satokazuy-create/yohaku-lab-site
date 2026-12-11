@@ -132,9 +132,16 @@ export default function CorporatePage() {
           <div className="grid grid-cols-1 gap-px overflow-hidden rounded-card-sm border border-border bg-border tab:grid-cols-3">
             <div className="flex flex-col gap-2 bg-surface p-6">
               <div className="text-xs text-ink-faint">担当</div>
-              <div className="text-[13.5px] leading-[1.7] text-ink-soft">
-                公認心理師／臨床発達心理士／社会福祉士／精神保健福祉士／キャリアコンサルタント
-              </div>
+              <dl className="m-0 flex flex-col gap-2 text-[13.5px] leading-[1.7] text-ink-soft">
+                <div>
+                  <dt className="text-xs text-ink-faint">国家資格</dt>
+                  <dd className="m-0">公認心理師／社会福祉士／精神保健福祉士／キャリアコンサルタント</dd>
+                </div>
+                <div>
+                  <dt className="text-xs text-ink-faint">民間資格</dt>
+                  <dd className="m-0">臨床発達心理士</dd>
+                </div>
+              </dl>
             </div>
             <div className="flex flex-col gap-2 bg-surface p-6">
               <div className="text-xs text-ink-faint">形式</div>

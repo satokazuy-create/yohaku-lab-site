@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import Image from "next/image";
 import Container from "@/components/Container";
 import DriftBlob from "@/components/DriftBlob";
 import Reveal from "@/components/Reveal";
@@ -61,6 +62,15 @@ export default function ProfilePage() {
 
       {/* ============ マニフェスト ============ */}
       <section className="mx-auto max-w-[680px] px-5 pb-8 pt-10 tab:px-10">
+        <Reveal className="mb-10 flex justify-center">
+          <Image
+            src="/images/profile-mountain-trail.webp"
+            alt="山の稜線に続く木道を歩く人の水彩イラスト"
+            width={600}
+            height={600}
+            className="h-[260px] w-[260px] object-cover tab:h-[320px] tab:w-[320px]"
+          />
+        </Reveal>
         <div className="flex flex-col gap-8 text-base leading-[2.15] text-ink-soft">
           <FadeParagraph>
             人生は、山登りのようなもの。
