@@ -11,7 +11,7 @@ export default function SimpleFooter({
     >
       {children}
       <div className="mt-5 text-xs text-ink-faint">
-        © YOHAKU Lab — Recovery Design Lab
+        © YOHAKU Lab — 余白をデザインする研究所
       </div>
     </footer>
   );

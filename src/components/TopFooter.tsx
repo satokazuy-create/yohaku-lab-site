@@ -36,7 +36,7 @@ export default function TopFooter() {
             <FooterColumn heading="SNS" links={SNS_LINKS} />
           </div>
           <div className="pt-7 text-xs text-ink-faint">
-            © YOHAKU Lab — Recovery Design Lab
+            © YOHAKU Lab — 余白をデザインする研究所
           </div>
         </Container>
       </Reveal>
